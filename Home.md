@@ -2,3 +2,5 @@
 ![新規登録](https://user-images.githubusercontent.com/106688656/193541584-2cd1a8f5-bdb7-40a6-ae10-89cc09af382f.PNG)
 ![ログイン](https://user-images.githubusercontent.com/106688656/193541543-5d39c4d6-1612-4f1b-a58d-8695ba48ff61.PNG)
 ![マイページ](https://user-images.githubusercontent.com/106688656/193542230-2be635f2-6ac1-43b5-a32d-cac326c744aa.PNG)
+![Month](https://user-images.githubusercontent.com/106688656/193542628-3445278f-a114-4bc9-ad6b-745d344441f0.PNG)
+![Week](https://user-images.githubusercontent.com/106688656/193542642-045af3fc-5bff-4425-9084-8c60db7f8d10.PNG)
